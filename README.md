@@ -22,11 +22,9 @@ I currently work in surface logging — mud logging, cuttings description, gas d
 
 ## 📫 Get in touch
 
-- LinkedIn: [link]
+- LinkedIn: linkedin.com/in/franckaninikacou
 - Email: frazsen@yahoo.fr
 - Open to petrophysics roles and collaboration
-
----
 
 *From mud logging to formation evaluation — one log at a time.*
  
