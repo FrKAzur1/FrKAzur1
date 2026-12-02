@@ -5,7 +5,7 @@ I currently work in surface logging — mud logging, cuttings description, gas d
 
 ## 🔄 What I'm working on
 
-- 📊 Python and Excel tools for well log analysis — LAS file handling, log visualization, petrophysical calculations
+- 📊 Techlog, Excel and Python tools for well log analysis — LAS file handling, log visualization, petrophysical calculations
 - 🧪 Practicing porosity, permeability, and water saturation workflows on public datasets
 - 📚 Deepening my knowledge of open-hole log interpretation and formation evaluation
 
