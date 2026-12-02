@@ -1,16 +1,34 @@
 ## Hi there 👋
 
 <!--
-**FrKAzur1/FrKAzur1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Surface Logging Geologist → Petrophysicist (in progress)**
 
-Here are some ideas to get you started:
+I currently work in surface logging — mud logging, cuttings description, gas data, and wellsite geology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🔄 What I'm working on
+
+- 📊 Python and Excel tools for well log analysis — LAS file handling, log visualization, petrophysical calculations
+- 🧪 Practicing porosity, permeability, and water saturation workflows on public datasets
+- 📚 Deepening my knowledge of open-hole log interpretation and formation evaluation
+
+## 🛠️ Tech & tools
+
+`Techlog`. `Petrel` ·`Excel` ·`Python` · `pandas` · `NumPy` · `matplotlib` · `lasio` · `Jupyter` · `Git`
+
+## 🎯 Goals
+
+- Transition from surface logging into a petrophysics role
+- Build a portfolio of reproducible well log analysis projects
+- Contribute to open-source geoscience tooling
+
+
+## 📫 Get in touch
+
+- LinkedIn: [link]
+- Email: frazsen@yahoo.fr
+- Open to petrophysics roles and collaboration
+
+---
+
+*From mud logging to formation evaluation — one log at a time.*
 -->
