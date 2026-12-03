@@ -15,7 +15,6 @@ I currently work in surface logging — mud logging, cuttings description, gas d
 
 ## 🎯 Goals
 
-- Transition from surface logging into a petrophysics role
 - Build a portfolio of reproducible well log analysis projects
 - Contribute to open-source geoscience tooling
 
